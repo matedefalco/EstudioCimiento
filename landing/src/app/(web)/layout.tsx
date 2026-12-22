@@ -9,7 +9,13 @@ const descripcion =
   "Armamos plataformas a medida para negocios chicos y te dejamos al mando. Probá los módulos de clientes, finanzas y hábitos.";
 
 export const metadata: Metadata = {
-  icons: { icon: "/favicon.svg" },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icono.svg", type: "image/svg+xml" },
+    ],
+    apple: "/icono-180.png",
+  },
   title: "Estudio Cimiento · Plataformas a medida para tu negocio",
   description: descripcion,
   openGraph: {

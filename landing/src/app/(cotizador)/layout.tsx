@@ -21,7 +21,13 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  icons: { icon: "/favicon.svg" },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icono.svg", type: "image/svg+xml" },
+    ],
+    apple: "/icono-180.png",
+  },
   title: "Estudio Cimiento · sistemas que ordenan tu operación",
   description:
     "Construimos sistemas a medida para pymes y equipos que necesitan ordenar su operación: tareas, finanzas, stock y más.",
