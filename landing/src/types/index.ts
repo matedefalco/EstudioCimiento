@@ -27,6 +27,8 @@ export interface Lead {
   status: LeadStatus;
   created_at: string;
   metadata?: {
+    origin?: string;
+    whatsapp?: string;
     rubro?: string;
     modalidad?: string;
     tools?: string[];
@@ -42,9 +44,12 @@ export interface QuoteSubmission {
   name: string;
   email: string;
   company?: string;
+  whatsapp?: string;
   message?: string;
   modules: string[];
   team_size: Lead["team_size"];
+  /** Formulario que lo mandó: "web" o, si falta, el cotizador */
+  origin?: string;
   rubro?: string;
   modalidad?: string;
   tools?: string[];
