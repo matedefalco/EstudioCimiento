@@ -34,6 +34,8 @@ export async function POST(request: NextRequest) {
         team_size: body.team_size,
         status: "new",
         metadata: {
+          origin: body.origin ?? "cotizador",
+          whatsapp: body.whatsapp ?? null,
           rubro: body.rubro ?? null,
           modalidad: body.modalidad ?? null,
           tools: body.tools ?? [],
